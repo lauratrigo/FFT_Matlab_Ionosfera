@@ -7,7 +7,7 @@ Script MATLAB para análise espectral de parâmetros ionosféricos usando Transf
 - **MATLAB**
 - **Gráficos e Visualização de Dados**
 
-![MATLAB Badge](https://img.shields.io/badge/MATLAB-R2023b-red)
+![MATLAB Badge](https://img.shields.io/badge/MATLAB-R2019b-red)
 
 ## 💡 Objetivo
 
